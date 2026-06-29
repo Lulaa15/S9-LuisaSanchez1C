@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Novatos de maquillaje</title>
+    <style>
+      body{font-family:Arial;background:#eaf4ff;margin:20px;}
+      header{background:#95c5a1;color:white;padding:25px;text-align:center;}
+      section{background:white;padding:18px;margin-top:15px;border-radius:12px;}
+      button{background:#075c47;padding:12px;border:none;border-radius:8px;cursor:pointer;font-weight:bold;}
+      #mensaje{color:#459292;font-size:20px;font-weight:bold;background:#f1f8ff;padding:12px;border-radius:10px;margin-top:15px;}
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <h1>Novatos</h1>
+      <p>Noticias, curiosidades y contenido para novatas en maquillaje.</p>
+    </header>
+    
+    <section>
+      <h2>Contenido destacado</h2>
+      <p>Explora información sobre maquillaje, skincare, maquillistas y tenicas sencillas.</p>
+      <button onclick="mostrarMensaje()">Ver mensaje profesional</button>
+      <p id="mensaje">     </p>
+    </section>
+    
+    <section>
+      <h2>Contacto</h2>
+      <p>Correo: beutye@gmail.com</p>
+    </section>
+
+
+    <script>
+      function mostrarMensaje(){
+        document.getElementById('mensaje').innerHTML='¡Bienvenida al mundo del maquillaje! Recuerda que la práctica constante y la paciencia son clave para mejorar tus habilidades. No tengas miedo de experimentar y encontrar tu propio estilo. ¡Disfruta del proceso y diviértete creando looks únicos!';
+    </script>
+    
+  </body>
+</html>
